@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizza Order Form</title>
+</head>
+<body>
+
+<h2>PIZZA ORDER FORM</h2>
+
+<form>
+
+<fieldset>
+<legend>Delivery Address</legend>
+
+full Name: <br>
+<input type="text" name="fullname"><br><br>
+
+street Address: <br>
+<input type="text" name="address"><br><br>
+
+phone: <br>
+<input type="tel" name="phone"><br><br>
+
+email:<br>
+ <input type="email" name="email"><br><br>
+
+password:<br>
+ <input type="password" name="password"><br><br>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Payment Information</legend>
+
+Card Type:
+<select name="card">
+    <option>Visa</option>
+    <option>Mastercard</option>
+    <option>Discover</option>
+</select>
+
+<br><br>
+
+Card Number:
+<input type="text" name="cardnumber">
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Customize Your Pizza</legend>
+
+Pizza Size:
+<select name="size">
+    <option selected>Large</option>
+    <option>Medium</option>
+    <option>Small</option>
+</select>
+
+<br><br>
+
+Quantity:
+<input type="number" name="quantity">
+
+<br><br>
+
+Spices:<br>
+        <input type="checkbox" name="spice" value="blackpepper"> Black pepper
+        <input type="checkbox" name="spice" value="bellpepper"> Bell peppers
+        <input type="checkbox" name="spice" value="mayo"> Mayonnaise
+
+<br><br>
+
+Meat:<br>
+            <input type="radio" name="meat" value="fish"> Fish
+            <input type="radio" name="meat" value="cow"> Cow
+             <input type="radio" name="meat" value="chicken"> Chicken
+
+<br><br>
+
+Other Requirements:<br>
+<textarea name="requirements"></textarea>
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Place Order">
+<input type="reset" value="Clear Order">
+
+</form>
+
+</body>
+</html>
